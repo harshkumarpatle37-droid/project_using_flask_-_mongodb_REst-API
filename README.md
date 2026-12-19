@@ -8,9 +8,7 @@
 
 ## Getting started
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+A full-stack web application featuring a **Flask** REST API backend and a web frontend that accepts user data from a form and persists it in **MongoDB**. It demonstrates end-to-end client-server data flow, server-side request handling, and database integration.
 
 ## Add your files
 
